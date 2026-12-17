@@ -1,0 +1,7 @@
+# PZRvm · Open Source
+
+> Personal open-source hub of Zerui Pang (PZRvm). Developer tools for Electron release automation and multi-account browser testing.
+
+- [Electron Release Kit (ERK)](https://pzrvm.github.io/electron-release-kit/): npm package, `erk` CLI, and reusable GitHub Actions workflow for electron-builder releases and auto-updates. macOS Sparkle + EdDSA auto-update without an Apple Developer certificate; electron-updater on Windows and Linux. Full LLM index: https://pzrvm.github.io/electron-release-kit/llms.txt
+- [Electron Release Kit（中文文档）](https://pzrvm.github.io/electron-release-kit/zh-CN/): 简体中文文档：五步接入、发版指南、自动更新、报错排查与三端打包。
+- [Multi-Session Browser](https://pzrvm.github.io/multi-session-browser/): Multi-account isolated Electron browser for QA testing and multi-account workflows (isolated cookies, localStorage, proxies, per-session DevTools).
